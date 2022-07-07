@@ -1,5 +1,3 @@
-# 💻 API Documentation
-
 ### Login
 POST ```/signIn```
 
